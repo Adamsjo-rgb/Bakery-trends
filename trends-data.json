@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T09:38:25.166580",
-  "generatedAt": "2026-12-22T09:38:25.166590",
+  "lastUpdated": "2026-12-23T09:15:56.216633",
+  "generatedAt": "2026-12-23T09:15:56.216645",
   "version": "2.0.0",
   "regions": [
     "uk",
@@ -13,14 +13,339 @@
       "id": "uk-trend-1",
       "rank": 1,
       "name": "tiramisu",
-      "summary": "tiramisu is trending in United Kingdom with 97/100 Google Trends score and 179 recent news articles",
+      "summary": "tiramisu is trending in United Kingdom with 85/100 Google Trends score and 117 recent news articles",
       "category": "sweet",
       "examples": [
         "tiramisu trend example 1",
         "tiramisu trend example 2",
         "tiramisu trend example 3"
       ],
-      "opportunity": "Capitalize on the tiramisu trend with creative menu items and social content. Currently trending with 179 news mentions.",
+      "opportunity": "Capitalize on the tiramisu trend with creative menu items and social content. Currently trending with 117 news mentions.",
+      "hashtags": [
+        "#tiramisu",
+        "#bakerytok",
+        "#bakerytrend",
+        "#bakery"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+      "imageSourceUrl": "https://unsplash.com/",
+      "imageCredit": "Unsplash",
+      "exampleUrl": "https://www.instagram.com/explore/tags/tiramisu",
+      "creators": [
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "Instagram",
+          "followers": 9000,
+          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
+        },
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "TikTok",
+          "followers": 17000,
+          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
+        }
+      ],
+      "momentum": "rising",
+      "growth": {
+        "week": 64,
+        "month": 44,
+        "year": 25
+      },
+      "platformSignals": [
+        {
+          "platform": "Instagram",
+          "mentions": 15267
+        },
+        {
+          "platform": "TikTok",
+          "mentions": 18534
+        },
+        {
+          "platform": "X",
+          "mentions": 2301
+        },
+        {
+          "platform": "Pinterest",
+          "mentions": 4068
+        },
+        {
+          "platform": "Reddit",
+          "mentions": 1135
+        }
+      ]
+    },
+    {
+      "id": "uk-trend-2",
+      "rank": 2,
+      "name": "croissant",
+      "summary": "croissant is trending in United Kingdom with 79/100 Google Trends score and 84 recent news articles",
+      "category": "bread",
+      "examples": [
+        "croissant trend example 1",
+        "croissant trend example 2",
+        "croissant trend example 3"
+      ],
+      "opportunity": "Capitalize on the croissant trend with creative menu items and social content. Currently trending with 84 news mentions.",
+      "hashtags": [
+        "#croissant",
+        "#bakerytok",
+        "#bakerytrend",
+        "#bakery"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+      "imageSourceUrl": "https://unsplash.com/",
+      "imageCredit": "Unsplash",
+      "exampleUrl": "https://www.instagram.com/explore/tags/croissant",
+      "creators": [
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "Instagram",
+          "followers": 10000,
+          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
+        },
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "TikTok",
+          "followers": 19000,
+          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
+        }
+      ],
+      "momentum": "steady",
+      "growth": {
+        "week": 60,
+        "month": 41,
+        "year": 23
+      },
+      "platformSignals": [
+        {
+          "platform": "Instagram",
+          "mentions": 13834
+        },
+        {
+          "platform": "TikTok",
+          "mentions": 25668
+        },
+        {
+          "platform": "X",
+          "mentions": 3002
+        },
+        {
+          "platform": "Pinterest",
+          "mentions": 8336
+        },
+        {
+          "platform": "Reddit",
+          "mentions": 2970
+        }
+      ]
+    },
+    {
+      "id": "uk-trend-3",
+      "rank": 3,
+      "name": "pistachio croissant",
+      "summary": "pistachio croissant is trending in United Kingdom with 75/100 Google Trends score and 132 recent news articles",
+      "category": "savoury",
+      "examples": [
+        "pistachio croissant trend example 1",
+        "pistachio croissant trend example 2",
+        "pistachio croissant trend example 3"
+      ],
+      "opportunity": "Capitalize on the pistachio croissant trend with creative menu items and social content. Currently trending with 132 news mentions.",
+      "hashtags": [
+        "#pistachiocroissant",
+        "#bakerytok",
+        "#bakerytrend",
+        "#bakery"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+      "imageSourceUrl": "https://unsplash.com/",
+      "imageCredit": "Unsplash",
+      "exampleUrl": "https://www.instagram.com/explore/tags/pistachiocroissant",
+      "creators": [
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "Instagram",
+          "followers": 11000,
+          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
+        },
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "TikTok",
+          "followers": 21000,
+          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
+        }
+      ],
+      "momentum": "cooling",
+      "growth": {
+        "week": 58,
+        "month": 40,
+        "year": 23
+      },
+      "platformSignals": [
+        {
+          "platform": "Instagram",
+          "mentions": 12482
+        },
+        {
+          "platform": "TikTok",
+          "mentions": 22964
+        },
+        {
+          "platform": "X",
+          "mentions": 3946
+        },
+        {
+          "platform": "Pinterest",
+          "mentions": 12928
+        },
+        {
+          "platform": "Reddit",
+          "mentions": 2210
+        }
+      ]
+    },
+    {
+      "id": "uk-trend-4",
+      "rank": 4,
+      "name": "macarons",
+      "summary": "macarons is trending in United Kingdom with 72/100 Google Trends score and 101 recent news articles",
+      "category": "laminated",
+      "examples": [
+        "macarons trend example 1",
+        "macarons trend example 2",
+        "macarons trend example 3"
+      ],
+      "opportunity": "Capitalize on the macarons trend with creative menu items and social content. Currently trending with 101 news mentions.",
+      "hashtags": [
+        "#macarons",
+        "#bakerytok",
+        "#bakerytrend",
+        "#bakery"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+      "imageSourceUrl": "https://unsplash.com/",
+      "imageCredit": "Unsplash",
+      "exampleUrl": "https://www.instagram.com/explore/tags/macarons",
+      "creators": [
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "Instagram",
+          "followers": 12000,
+          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
+        },
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "TikTok",
+          "followers": 23000,
+          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
+        }
+      ],
+      "momentum": "accelerating",
+      "growth": {
+        "week": 56,
+        "month": 39,
+        "year": 22
+      },
+      "platformSignals": [
+        {
+          "platform": "Instagram",
+          "mentions": 10451
+        },
+        {
+          "platform": "TikTok",
+          "mentions": 8902
+        },
+        {
+          "platform": "X",
+          "mentions": 2853
+        },
+        {
+          "platform": "Pinterest",
+          "mentions": 4804
+        },
+        {
+          "platform": "Reddit",
+          "mentions": 1055
+        }
+      ]
+    },
+    {
+      "id": "uk-trend-5",
+      "rank": 5,
+      "name": "matcha pastry",
+      "summary": "matcha pastry is trending in United Kingdom with 69/100 Google Trends score and 138 recent news articles",
+      "category": "total",
+      "examples": [
+        "matcha pastry trend example 1",
+        "matcha pastry trend example 2",
+        "matcha pastry trend example 3"
+      ],
+      "opportunity": "Capitalize on the matcha pastry trend with creative menu items and social content. Currently trending with 138 news mentions.",
+      "hashtags": [
+        "#matchapastry",
+        "#bakerytok",
+        "#bakerytrend",
+        "#bakery"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+      "imageSourceUrl": "https://unsplash.com/",
+      "imageCredit": "Unsplash",
+      "exampleUrl": "https://www.instagram.com/explore/tags/matchapastry",
+      "creators": [
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "Instagram",
+          "followers": 13000,
+          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
+        },
+        {
+          "handle": "@bakerytrendwatch",
+          "platform": "TikTok",
+          "followers": 25000,
+          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
+        }
+      ],
+      "momentum": "rising",
+      "growth": {
+        "week": 55,
+        "month": 38,
+        "year": 22
+      },
+      "platformSignals": [
+        {
+          "platform": "Instagram",
+          "mentions": 8488
+        },
+        {
+          "platform": "TikTok",
+          "mentions": 14976
+        },
+        {
+          "platform": "X",
+          "mentions": 1964
+        },
+        {
+          "platform": "Pinterest",
+          "mentions": 6952
+        },
+        {
+          "platform": "Reddit",
+          "mentions": 3240
+        }
+      ]
+    },
+    {
+      "id": "europe-trend-1",
+      "rank": 1,
+      "name": "tiramisu",
+      "summary": "tiramisu is trending in Europe with 97/100 Google Trends score and 117 recent news articles",
+      "category": "sweet",
+      "examples": [
+        "tiramisu trend example 1",
+        "tiramisu trend example 2",
+        "tiramisu trend example 3"
+      ],
+      "opportunity": "Capitalize on the tiramisu trend with creative menu items and social content. Currently trending with 117 news mentions.",
       "hashtags": [
         "#tiramisu",
         "#bakerytok",
@@ -54,38 +379,38 @@
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 8529
+          "mentions": 15267
         },
         {
           "platform": "TikTok",
-          "mentions": 25058
+          "mentions": 18534
         },
         {
           "platform": "X",
-          "mentions": 2087
+          "mentions": 2301
         },
         {
           "platform": "Pinterest",
-          "mentions": 7116
+          "mentions": 4068
         },
         {
           "platform": "Reddit",
-          "mentions": 3445
+          "mentions": 1135
         }
       ]
     },
     {
-      "id": "uk-trend-2",
+      "id": "europe-trend-2",
       "rank": 2,
       "name": "croissant",
-      "summary": "croissant is trending in United Kingdom with 91/100 Google Trends score and 168 recent news articles",
+      "summary": "croissant is trending in Europe with 91/100 Google Trends score and 84 recent news articles",
       "category": "bread",
       "examples": [
         "croissant trend example 1",
         "croissant trend example 2",
         "croissant trend example 3"
       ],
-      "opportunity": "Capitalize on the croissant trend with creative menu items and social content. Currently trending with 168 news mentions.",
+      "opportunity": "Capitalize on the croissant trend with creative menu items and social content. Currently trending with 84 news mentions.",
       "hashtags": [
         "#croissant",
         "#bakerytok",
@@ -119,38 +444,38 @@
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 17518
+          "mentions": 13834
         },
         {
           "platform": "TikTok",
-          "mentions": 13036
+          "mentions": 25668
         },
         {
           "platform": "X",
-          "mentions": 4054
+          "mentions": 3002
         },
         {
           "platform": "Pinterest",
-          "mentions": 3072
+          "mentions": 8336
         },
         {
           "platform": "Reddit",
-          "mentions": 3390
+          "mentions": 2970
         }
       ]
     },
     {
-      "id": "uk-trend-3",
+      "id": "europe-trend-3",
       "rank": 3,
       "name": "pistachio croissant",
-      "summary": "pistachio croissant is trending in United Kingdom with 87/100 Google Trends score and 58 recent news articles",
+      "summary": "pistachio croissant is trending in Europe with 87/100 Google Trends score and 132 recent news articles",
       "category": "savoury",
       "examples": [
         "pistachio croissant trend example 1",
         "pistachio croissant trend example 2",
         "pistachio croissant trend example 3"
       ],
-      "opportunity": "Capitalize on the pistachio croissant trend with creative menu items and social content. Currently trending with 58 news mentions.",
+      "opportunity": "Capitalize on the pistachio croissant trend with creative menu items and social content. Currently trending with 132 news mentions.",
       "hashtags": [
         "#pistachiocroissant",
         "#bakerytok",
@@ -184,38 +509,38 @@
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 13408
+          "mentions": 12482
         },
         {
           "platform": "TikTok",
-          "mentions": 14816
+          "mentions": 22964
         },
         {
           "platform": "X",
-          "mentions": 1724
+          "mentions": 3946
         },
         {
           "platform": "Pinterest",
-          "mentions": 6632
+          "mentions": 12928
         },
         {
           "platform": "Reddit",
-          "mentions": 840
+          "mentions": 2210
         }
       ]
     },
     {
-      "id": "uk-trend-4",
+      "id": "europe-trend-4",
       "rank": 4,
       "name": "macarons",
-      "summary": "macarons is trending in United Kingdom with 84/100 Google Trends score and 208 recent news articles",
+      "summary": "macarons is trending in Europe with 84/100 Google Trends score and 101 recent news articles",
       "category": "laminated",
       "examples": [
         "macarons trend example 1",
         "macarons trend example 2",
         "macarons trend example 3"
       ],
-      "opportunity": "Capitalize on the macarons trend with creative menu items and social content. Currently trending with 208 news mentions.",
+      "opportunity": "Capitalize on the macarons trend with creative menu items and social content. Currently trending with 101 news mentions.",
       "hashtags": [
         "#macarons",
         "#bakerytok",
@@ -249,38 +574,38 @@
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 10158
+          "mentions": 10451
         },
         {
           "platform": "TikTok",
-          "mentions": 18316
+          "mentions": 8902
         },
         {
           "platform": "X",
-          "mentions": 1974
+          "mentions": 2853
         },
         {
           "platform": "Pinterest",
-          "mentions": 3632
+          "mentions": 4804
         },
         {
           "platform": "Reddit",
-          "mentions": 2590
+          "mentions": 1055
         }
       ]
     },
     {
-      "id": "uk-trend-5",
+      "id": "europe-trend-5",
       "rank": 5,
       "name": "matcha pastry",
-      "summary": "matcha pastry is trending in United Kingdom with 81/100 Google Trends score and 131 recent news articles",
+      "summary": "matcha pastry is trending in Europe with 81/100 Google Trends score and 138 recent news articles",
       "category": "total",
       "examples": [
         "matcha pastry trend example 1",
         "matcha pastry trend example 2",
         "matcha pastry trend example 3"
       ],
-      "opportunity": "Capitalize on the matcha pastry trend with creative menu items and social content. Currently trending with 131 news mentions.",
+      "opportunity": "Capitalize on the matcha pastry trend with creative menu items and social content. Currently trending with 138 news mentions.",
       "hashtags": [
         "#matchapastry",
         "#bakerytok",
@@ -314,348 +639,23 @@
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 19681
+          "mentions": 8488
         },
         {
           "platform": "TikTok",
-          "mentions": 27362
+          "mentions": 14976
         },
         {
           "platform": "X",
-          "mentions": 5543
+          "mentions": 1964
         },
         {
           "platform": "Pinterest",
-          "mentions": 11724
+          "mentions": 6952
         },
         {
           "platform": "Reddit",
-          "mentions": 2205
-        }
-      ]
-    },
-    {
-      "id": "europe-trend-1",
-      "rank": 1,
-      "name": "tiramisu",
-      "summary": "tiramisu is trending in Europe with 89/100 Google Trends score and 179 recent news articles",
-      "category": "sweet",
-      "examples": [
-        "tiramisu trend example 1",
-        "tiramisu trend example 2",
-        "tiramisu trend example 3"
-      ],
-      "opportunity": "Capitalize on the tiramisu trend with creative menu items and social content. Currently trending with 179 news mentions.",
-      "hashtags": [
-        "#tiramisu",
-        "#bakerytok",
-        "#bakerytrend",
-        "#bakery"
-      ],
-      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
-      "imageSourceUrl": "https://unsplash.com/",
-      "imageCredit": "Unsplash",
-      "exampleUrl": "https://www.instagram.com/explore/tags/tiramisu",
-      "creators": [
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "Instagram",
-          "followers": 9000,
-          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
-        },
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "TikTok",
-          "followers": 17000,
-          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
-        }
-      ],
-      "momentum": "rising",
-      "growth": {
-        "week": 67,
-        "month": 46,
-        "year": 26
-      },
-      "platformSignals": [
-        {
-          "platform": "Instagram",
-          "mentions": 8529
-        },
-        {
-          "platform": "TikTok",
-          "mentions": 25058
-        },
-        {
-          "platform": "X",
-          "mentions": 2087
-        },
-        {
-          "platform": "Pinterest",
-          "mentions": 7116
-        },
-        {
-          "platform": "Reddit",
-          "mentions": 3445
-        }
-      ]
-    },
-    {
-      "id": "europe-trend-2",
-      "rank": 2,
-      "name": "croissant",
-      "summary": "croissant is trending in Europe with 83/100 Google Trends score and 168 recent news articles",
-      "category": "bread",
-      "examples": [
-        "croissant trend example 1",
-        "croissant trend example 2",
-        "croissant trend example 3"
-      ],
-      "opportunity": "Capitalize on the croissant trend with creative menu items and social content. Currently trending with 168 news mentions.",
-      "hashtags": [
-        "#croissant",
-        "#bakerytok",
-        "#bakerytrend",
-        "#bakery"
-      ],
-      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
-      "imageSourceUrl": "https://unsplash.com/",
-      "imageCredit": "Unsplash",
-      "exampleUrl": "https://www.instagram.com/explore/tags/croissant",
-      "creators": [
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "Instagram",
-          "followers": 10000,
-          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
-        },
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "TikTok",
-          "followers": 19000,
-          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
-        }
-      ],
-      "momentum": "steady",
-      "growth": {
-        "week": 63,
-        "month": 43,
-        "year": 25
-      },
-      "platformSignals": [
-        {
-          "platform": "Instagram",
-          "mentions": 17518
-        },
-        {
-          "platform": "TikTok",
-          "mentions": 13036
-        },
-        {
-          "platform": "X",
-          "mentions": 4054
-        },
-        {
-          "platform": "Pinterest",
-          "mentions": 3072
-        },
-        {
-          "platform": "Reddit",
-          "mentions": 3390
-        }
-      ]
-    },
-    {
-      "id": "europe-trend-3",
-      "rank": 3,
-      "name": "pistachio croissant",
-      "summary": "pistachio croissant is trending in Europe with 79/100 Google Trends score and 58 recent news articles",
-      "category": "savoury",
-      "examples": [
-        "pistachio croissant trend example 1",
-        "pistachio croissant trend example 2",
-        "pistachio croissant trend example 3"
-      ],
-      "opportunity": "Capitalize on the pistachio croissant trend with creative menu items and social content. Currently trending with 58 news mentions.",
-      "hashtags": [
-        "#pistachiocroissant",
-        "#bakerytok",
-        "#bakerytrend",
-        "#bakery"
-      ],
-      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
-      "imageSourceUrl": "https://unsplash.com/",
-      "imageCredit": "Unsplash",
-      "exampleUrl": "https://www.instagram.com/explore/tags/pistachiocroissant",
-      "creators": [
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "Instagram",
-          "followers": 11000,
-          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
-        },
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "TikTok",
-          "followers": 21000,
-          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
-        }
-      ],
-      "momentum": "cooling",
-      "growth": {
-        "week": 61,
-        "month": 42,
-        "year": 24
-      },
-      "platformSignals": [
-        {
-          "platform": "Instagram",
-          "mentions": 13408
-        },
-        {
-          "platform": "TikTok",
-          "mentions": 14816
-        },
-        {
-          "platform": "X",
-          "mentions": 1724
-        },
-        {
-          "platform": "Pinterest",
-          "mentions": 6632
-        },
-        {
-          "platform": "Reddit",
-          "mentions": 840
-        }
-      ]
-    },
-    {
-      "id": "europe-trend-4",
-      "rank": 4,
-      "name": "macarons",
-      "summary": "macarons is trending in Europe with 76/100 Google Trends score and 208 recent news articles",
-      "category": "laminated",
-      "examples": [
-        "macarons trend example 1",
-        "macarons trend example 2",
-        "macarons trend example 3"
-      ],
-      "opportunity": "Capitalize on the macarons trend with creative menu items and social content. Currently trending with 208 news mentions.",
-      "hashtags": [
-        "#macarons",
-        "#bakerytok",
-        "#bakerytrend",
-        "#bakery"
-      ],
-      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
-      "imageSourceUrl": "https://unsplash.com/",
-      "imageCredit": "Unsplash",
-      "exampleUrl": "https://www.instagram.com/explore/tags/macarons",
-      "creators": [
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "Instagram",
-          "followers": 12000,
-          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
-        },
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "TikTok",
-          "followers": 23000,
-          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
-        }
-      ],
-      "momentum": "accelerating",
-      "growth": {
-        "week": 59,
-        "month": 41,
-        "year": 24
-      },
-      "platformSignals": [
-        {
-          "platform": "Instagram",
-          "mentions": 10158
-        },
-        {
-          "platform": "TikTok",
-          "mentions": 18316
-        },
-        {
-          "platform": "X",
-          "mentions": 1974
-        },
-        {
-          "platform": "Pinterest",
-          "mentions": 3632
-        },
-        {
-          "platform": "Reddit",
-          "mentions": 2590
-        }
-      ]
-    },
-    {
-      "id": "europe-trend-5",
-      "rank": 5,
-      "name": "matcha pastry",
-      "summary": "matcha pastry is trending in Europe with 73/100 Google Trends score and 131 recent news articles",
-      "category": "total",
-      "examples": [
-        "matcha pastry trend example 1",
-        "matcha pastry trend example 2",
-        "matcha pastry trend example 3"
-      ],
-      "opportunity": "Capitalize on the matcha pastry trend with creative menu items and social content. Currently trending with 131 news mentions.",
-      "hashtags": [
-        "#matchapastry",
-        "#bakerytok",
-        "#bakerytrend",
-        "#bakery"
-      ],
-      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
-      "imageSourceUrl": "https://unsplash.com/",
-      "imageCredit": "Unsplash",
-      "exampleUrl": "https://www.instagram.com/explore/tags/matchapastry",
-      "creators": [
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "Instagram",
-          "followers": 13000,
-          "profileUrl": "https://www.instagram.com/bakerytrendwatch"
-        },
-        {
-          "handle": "@bakerytrendwatch",
-          "platform": "TikTok",
-          "followers": 25000,
-          "profileUrl": "https://www.tiktok.com/@bakerytrendwatch"
-        }
-      ],
-      "momentum": "rising",
-      "growth": {
-        "week": 58,
-        "month": 40,
-        "year": 24
-      },
-      "platformSignals": [
-        {
-          "platform": "Instagram",
-          "mentions": 19681
-        },
-        {
-          "platform": "TikTok",
-          "mentions": 27362
-        },
-        {
-          "platform": "X",
-          "mentions": 5543
-        },
-        {
-          "platform": "Pinterest",
-          "mentions": 11724
-        },
-        {
-          "platform": "Reddit",
-          "mentions": 2205
+          "mentions": 3240
         }
       ]
     },
@@ -663,14 +663,14 @@
       "id": "usa-trend-1",
       "rank": 1,
       "name": "tiramisu",
-      "summary": "tiramisu is trending in United States with 89/100 Google Trends score and 179 recent news articles",
+      "summary": "tiramisu is trending in United States with 96/100 Google Trends score and 117 recent news articles",
       "category": "sweet",
       "examples": [
         "tiramisu trend example 1",
         "tiramisu trend example 2",
         "tiramisu trend example 3"
       ],
-      "opportunity": "Capitalize on the tiramisu trend with creative menu items and social content. Currently trending with 179 news mentions.",
+      "opportunity": "Capitalize on the tiramisu trend with creative menu items and social content. Currently trending with 117 news mentions.",
       "hashtags": [
         "#tiramisu",
         "#bakerytok",
@@ -697,30 +697,30 @@
       ],
       "momentum": "rising",
       "growth": {
-        "week": 67,
-        "month": 46,
-        "year": 26
+        "week": 72,
+        "month": 50,
+        "year": 29
       },
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 8529
+          "mentions": 15267
         },
         {
           "platform": "TikTok",
-          "mentions": 25058
+          "mentions": 18534
         },
         {
           "platform": "X",
-          "mentions": 2087
+          "mentions": 2301
         },
         {
           "platform": "Pinterest",
-          "mentions": 7116
+          "mentions": 4068
         },
         {
           "platform": "Reddit",
-          "mentions": 3445
+          "mentions": 1135
         }
       ]
     },
@@ -728,14 +728,14 @@
       "id": "usa-trend-2",
       "rank": 2,
       "name": "croissant",
-      "summary": "croissant is trending in United States with 83/100 Google Trends score and 168 recent news articles",
+      "summary": "croissant is trending in United States with 90/100 Google Trends score and 84 recent news articles",
       "category": "bread",
       "examples": [
         "croissant trend example 1",
         "croissant trend example 2",
         "croissant trend example 3"
       ],
-      "opportunity": "Capitalize on the croissant trend with creative menu items and social content. Currently trending with 168 news mentions.",
+      "opportunity": "Capitalize on the croissant trend with creative menu items and social content. Currently trending with 84 news mentions.",
       "hashtags": [
         "#croissant",
         "#bakerytok",
@@ -762,30 +762,30 @@
       ],
       "momentum": "steady",
       "growth": {
-        "week": 63,
-        "month": 43,
-        "year": 25
+        "week": 69,
+        "month": 48,
+        "year": 28
       },
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 17518
+          "mentions": 13834
         },
         {
           "platform": "TikTok",
-          "mentions": 13036
+          "mentions": 25668
         },
         {
           "platform": "X",
-          "mentions": 4054
+          "mentions": 3002
         },
         {
           "platform": "Pinterest",
-          "mentions": 3072
+          "mentions": 8336
         },
         {
           "platform": "Reddit",
-          "mentions": 3390
+          "mentions": 2970
         }
       ]
     },
@@ -793,14 +793,14 @@
       "id": "usa-trend-3",
       "rank": 3,
       "name": "pistachio croissant",
-      "summary": "pistachio croissant is trending in United States with 79/100 Google Trends score and 58 recent news articles",
+      "summary": "pistachio croissant is trending in United States with 86/100 Google Trends score and 132 recent news articles",
       "category": "savoury",
       "examples": [
         "pistachio croissant trend example 1",
         "pistachio croissant trend example 2",
         "pistachio croissant trend example 3"
       ],
-      "opportunity": "Capitalize on the pistachio croissant trend with creative menu items and social content. Currently trending with 58 news mentions.",
+      "opportunity": "Capitalize on the pistachio croissant trend with creative menu items and social content. Currently trending with 132 news mentions.",
       "hashtags": [
         "#pistachiocroissant",
         "#bakerytok",
@@ -827,30 +827,30 @@
       ],
       "momentum": "cooling",
       "growth": {
-        "week": 61,
-        "month": 42,
-        "year": 24
+        "week": 66,
+        "month": 46,
+        "year": 27
       },
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 13408
+          "mentions": 12482
         },
         {
           "platform": "TikTok",
-          "mentions": 14816
+          "mentions": 22964
         },
         {
           "platform": "X",
-          "mentions": 1724
+          "mentions": 3946
         },
         {
           "platform": "Pinterest",
-          "mentions": 6632
+          "mentions": 12928
         },
         {
           "platform": "Reddit",
-          "mentions": 840
+          "mentions": 2210
         }
       ]
     },
@@ -858,14 +858,14 @@
       "id": "usa-trend-4",
       "rank": 4,
       "name": "macarons",
-      "summary": "macarons is trending in United States with 76/100 Google Trends score and 208 recent news articles",
+      "summary": "macarons is trending in United States with 83/100 Google Trends score and 101 recent news articles",
       "category": "laminated",
       "examples": [
         "macarons trend example 1",
         "macarons trend example 2",
         "macarons trend example 3"
       ],
-      "opportunity": "Capitalize on the macarons trend with creative menu items and social content. Currently trending with 208 news mentions.",
+      "opportunity": "Capitalize on the macarons trend with creative menu items and social content. Currently trending with 101 news mentions.",
       "hashtags": [
         "#macarons",
         "#bakerytok",
@@ -892,30 +892,30 @@
       ],
       "momentum": "accelerating",
       "growth": {
-        "week": 59,
-        "month": 41,
-        "year": 24
+        "week": 65,
+        "month": 45,
+        "year": 27
       },
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 10158
+          "mentions": 10451
         },
         {
           "platform": "TikTok",
-          "mentions": 18316
+          "mentions": 8902
         },
         {
           "platform": "X",
-          "mentions": 1974
+          "mentions": 2853
         },
         {
           "platform": "Pinterest",
-          "mentions": 3632
+          "mentions": 4804
         },
         {
           "platform": "Reddit",
-          "mentions": 2590
+          "mentions": 1055
         }
       ]
     },
@@ -923,14 +923,14 @@
       "id": "usa-trend-5",
       "rank": 5,
       "name": "matcha pastry",
-      "summary": "matcha pastry is trending in United States with 73/100 Google Trends score and 131 recent news articles",
+      "summary": "matcha pastry is trending in United States with 80/100 Google Trends score and 138 recent news articles",
       "category": "total",
       "examples": [
         "matcha pastry trend example 1",
         "matcha pastry trend example 2",
         "matcha pastry trend example 3"
       ],
-      "opportunity": "Capitalize on the matcha pastry trend with creative menu items and social content. Currently trending with 131 news mentions.",
+      "opportunity": "Capitalize on the matcha pastry trend with creative menu items and social content. Currently trending with 138 news mentions.",
       "hashtags": [
         "#matchapastry",
         "#bakerytok",
@@ -957,30 +957,30 @@
       ],
       "momentum": "rising",
       "growth": {
-        "week": 58,
-        "month": 40,
-        "year": 24
+        "week": 64,
+        "month": 45,
+        "year": 27
       },
       "platformSignals": [
         {
           "platform": "Instagram",
-          "mentions": 19681
+          "mentions": 8488
         },
         {
           "platform": "TikTok",
-          "mentions": 27362
+          "mentions": 14976
         },
         {
           "platform": "X",
-          "mentions": 5543
+          "mentions": 1964
         },
         {
           "platform": "Pinterest",
-          "mentions": 11724
+          "mentions": 6952
         },
         {
           "platform": "Reddit",
-          "mentions": 2205
+          "mentions": 3240
         }
       ]
     }
